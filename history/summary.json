@@ -5,16 +5,16 @@
     "icon": "https://suarezsaas.com/icon.svg",
     "slug": "api-de-la-plataforma",
     "status": "down",
-    "uptime": "49.93%",
-    "uptimeDay": "99.90%",
+    "uptime": "49.31%",
+    "uptimeDay": "25.02%",
     "uptimeWeek": "78.75%",
     "uptimeMonth": "16.21%",
-    "uptimeYear": "49.93%",
-    "time": 249,
-    "timeDay": 112,
-    "timeWeek": 266,
+    "uptimeYear": "49.31%",
+    "time": 246,
+    "timeDay": 54,
+    "timeWeek": 258,
     "timeMonth": 146,
-    "timeYear": 249,
+    "timeYear": 246,
     "dailyMinutesDown": {
       "2026-12-26": 1333,
       "2026-12-25": 1440,
@@ -47,7 +47,8 @@
       "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 53,
-      "2027-01-01": 1
+      "2027-01-02": 270,
+      "2027-01-01": 809
     }
   },
   {
@@ -56,16 +57,16 @@
     "icon": "https://suarezsaas.com/icon.svg",
     "slug": "api-de-futuro-gym",
     "status": "down",
-    "uptime": "49.93%",
-    "uptimeDay": "99.91%",
+    "uptime": "49.31%",
+    "uptimeDay": "25.04%",
     "uptimeWeek": "78.75%",
     "uptimeMonth": "16.22%",
-    "uptimeYear": "49.93%",
-    "time": 322,
-    "timeDay": 119,
-    "timeWeek": 442,
-    "timeMonth": 205,
-    "timeYear": 322,
+    "uptimeYear": "49.31%",
+    "time": 319,
+    "timeDay": 83,
+    "timeWeek": 451,
+    "timeMonth": 206,
+    "timeYear": 319,
     "dailyMinutesDown": {
       "2026-12-26": 1333,
       "2026-12-25": 1440,
@@ -98,7 +99,8 @@
       "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 52,
-      "2027-01-01": 1
+      "2027-01-02": 270,
+      "2027-01-01": 809
     }
   },
   {
@@ -107,16 +109,16 @@
     "icon": "https://suarezsaas.com/icon.svg",
     "slug": "api-de-erp-market",
     "status": "down",
-    "uptime": "49.93%",
-    "uptimeDay": "99.93%",
+    "uptime": "49.31%",
+    "uptimeDay": "25.05%",
     "uptimeWeek": "78.75%",
     "uptimeMonth": "16.22%",
-    "uptimeYear": "49.93%",
-    "time": 304,
-    "timeDay": 106,
-    "timeWeek": 277,
+    "uptimeYear": "49.31%",
+    "time": 301,
+    "timeDay": 75,
+    "timeWeek": 282,
     "timeMonth": 161,
-    "timeYear": 304,
+    "timeYear": 301,
     "dailyMinutesDown": {
       "2026-12-26": 1333,
       "2026-12-25": 1440,
@@ -149,7 +151,8 @@
       "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 52,
-      "2027-01-01": 1
+      "2027-01-02": 270,
+      "2027-01-01": 809
     }
   },
   {
@@ -158,16 +161,16 @@
     "icon": "https://suarezsaas.com/icon.svg",
     "slug": "futuro-gym",
     "status": "down",
-    "uptime": "49.93%",
-    "uptimeDay": "99.94%",
+    "uptime": "49.31%",
+    "uptimeDay": "25.07%",
     "uptimeWeek": "78.75%",
     "uptimeMonth": "16.22%",
-    "uptimeYear": "49.93%",
-    "time": 1514,
-    "timeDay": 1763,
-    "timeWeek": 2723,
-    "timeMonth": 823,
-    "timeYear": 1514,
+    "uptimeYear": "49.31%",
+    "time": 1493,
+    "timeDay": 159,
+    "timeWeek": 2734,
+    "timeMonth": 825,
+    "timeYear": 1493,
     "dailyMinutesDown": {
       "2026-12-26": 1333,
       "2026-12-25": 1440,
@@ -200,7 +203,8 @@
       "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 52,
-      "2027-01-01": 1
+      "2027-01-02": 270,
+      "2027-01-01": 809
     }
   },
   {
@@ -209,16 +213,16 @@
     "icon": "https://suarezsaas.com/icon.svg",
     "slug": "erp-market",
     "status": "down",
-    "uptime": "49.93%",
-    "uptimeDay": "99.96%",
+    "uptime": "49.31%",
+    "uptimeDay": "25.08%",
     "uptimeWeek": "78.76%",
     "uptimeMonth": "16.22%",
-    "uptimeYear": "49.93%",
-    "time": 1458,
-    "timeDay": 1579,
-    "timeWeek": 2654,
-    "timeMonth": 801,
-    "timeYear": 1458,
+    "uptimeYear": "49.31%",
+    "time": 1438,
+    "timeDay": 96,
+    "timeWeek": 2659,
+    "timeMonth": 800,
+    "timeYear": 1438,
     "dailyMinutesDown": {
       "2026-12-26": 1333,
       "2026-12-25": 1440,
@@ -251,7 +255,8 @@
       "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 52,
-      "2027-01-01": 1
+      "2027-01-02": 270,
+      "2027-01-01": 808
     }
   },
   {
@@ -260,16 +265,16 @@
     "icon": "https://suarezsaas.com/icon.svg",
     "slug": "consola-de-administracion",
     "status": "down",
-    "uptime": "49.93%",
-    "uptimeDay": "99.97%",
+    "uptime": "49.31%",
+    "uptimeDay": "25.10%",
     "uptimeWeek": "78.76%",
     "uptimeMonth": "16.22%",
-    "uptimeYear": "49.93%",
-    "time": 1502,
-    "timeDay": 1600,
-    "timeWeek": 2677,
-    "timeMonth": 811,
-    "timeYear": 1502,
+    "uptimeYear": "49.31%",
+    "time": 1481,
+    "timeDay": 79,
+    "timeWeek": 2684,
+    "timeMonth": 808,
+    "timeYear": 1481,
     "dailyMinutesDown": {
       "2026-12-26": 1333,
       "2026-12-25": 1440,
@@ -302,7 +307,8 @@
       "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 51,
-      "2027-01-01": 0
+      "2027-01-02": 270,
+      "2027-01-01": 808
     }
   },
   {
@@ -311,16 +317,16 @@
     "icon": "https://suarezsaas.com/icon.svg",
     "slug": "sitio-web",
     "status": "down",
-    "uptime": "49.93%",
-    "uptimeDay": "99.99%",
+    "uptime": "49.31%",
+    "uptimeDay": "25.11%",
     "uptimeWeek": "78.76%",
     "uptimeMonth": "16.22%",
-    "uptimeYear": "49.93%",
-    "time": 927,
-    "timeDay": 564,
-    "timeWeek": 1357,
-    "timeMonth": 454,
-    "timeYear": 927,
+    "uptimeYear": "49.31%",
+    "time": 915,
+    "timeDay": 100,
+    "timeWeek": 1359,
+    "timeMonth": 455,
+    "timeYear": 915,
     "dailyMinutesDown": {
       "2026-12-26": 1333,
       "2026-12-25": 1440,
@@ -353,7 +359,8 @@
       "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 51,
-      "2027-01-01": 0
+      "2027-01-02": 270,
+      "2027-01-01": 808
     }
   }
 ]
